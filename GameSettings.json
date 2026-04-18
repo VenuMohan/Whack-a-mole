@@ -1,0 +1,9 @@
+{
+  "MaxProjectileForce": 1000,
+  "BaseScoreValue": 7,
+  "ForceSliderMoveSpeed": 0.5,
+  "RegMoleHiddenTime": 2,
+  "RegMoleVisibleTime": 2,
+  "AdvMoleHiddenTime": 3,
+  "AdvMoleVisibleTime": 1
+}
